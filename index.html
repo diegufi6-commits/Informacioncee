@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Información del evento</title>
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    padding: 40px;
+    background: #0f172a;
+    color: white;
+}
+.box {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    display: inline-block;
+}
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #22c55e;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h2>Información del evento</h2>
+
+<p id="texto">
+Nombre: TU NOMBRE<br>
+Banco: TU BANCO<br>
+Cuenta: 12345678<br>
+Rut: 11.111.111-1<br>
+Correo: correo@email.com
+</p>
+
+<button onclick="copiar()">Copiar datos</button>
+<p id="msg"></p>
+
+<p style="margin-top:20px; font-size:12px; opacity:0.7;">
+Sitio informativo. No se solicitan datos personales.
+</p>
+</div>
+
+<script>
+function copiar() {
+    const texto = document.getElementById("texto").innerText;
+    navigator.clipboard.writeText(texto);
+    document.getElementById("msg").innerText = "Copiado ✅";
+}
+</script>
+
+</body>
+</html>
